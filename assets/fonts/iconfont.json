@@ -1,0 +1,30 @@
+{
+  "id": "5155067",
+  "name": "test",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "2918981",
+      "name": "panda",
+      "font_class": "panda",
+      "unicode": "e604",
+      "unicode_decimal": 58884
+    },
+    {
+      "icon_id": "6808028",
+      "name": "Panda",
+      "font_class": "Panda",
+      "unicode": "ed19",
+      "unicode_decimal": 60697
+    },
+    {
+      "icon_id": "8744418",
+      "name": "40-panda",
+      "font_class": "-panda",
+      "unicode": "e755",
+      "unicode_decimal": 59221
+    }
+  ]
+}
